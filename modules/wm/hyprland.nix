@@ -17,7 +17,7 @@
     };
     environment.loginShellInit = ''
       if [ -z "$DISPLAY" ] && [ "$(tty)" = /dev/tty1 ]; then
-          sleep 3; exec start-hyprland
+          exec start-hyprland
       fi
     '';
     xdg.portal = {
@@ -26,9 +26,9 @@
         xdg-desktop-portal-hyprland
         xdg-desktop-portal-gtk
       ];
-      config.hyprland.default = [
-        "gtk"
+      config.common.default = [
         "hyprland"
+        "gtk"
       ];
     };
     environment.systemPackages = with pkgs; [
