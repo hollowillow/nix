@@ -18,8 +18,8 @@
         "sd_mod"
       ];
       kernelModules = ["amdgpu"];
-      verbose = false;
-      systemd.enable = true;
+      # verbose = false;
+      # systemd.enable = true;
     };
     kernelModules = ["kvm-amd"];
     consoleLogLevel = 3;
