@@ -14,8 +14,15 @@
     nixd # nix language server
     sqlite # database
 
+    # archive utils
+    zip
+    unzip
+
     iproute2 # ip command
     unixtools.ping # ping command
+
+    caligula # disk imaging
+
     stow
     keepassxc
     yq
