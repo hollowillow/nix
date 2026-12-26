@@ -6,6 +6,8 @@
     ./cli/git.nix
     ./other/xdgDirs.nix
     ./other/theme.nix
+    ./sound/easyeffects.nix
+    ./sound/reaper.nix
   ];
 
   modules.browser.librewolf.enable = lib.mkDefault true;
@@ -14,4 +16,6 @@
   modules.cli.git.enable = lib.mkDefault true;
   modules.other.xdgDirs.enable = lib.mkDefault true;
   modules.other.theme.enable = lib.mkDefault true;
+  modules.sound.easyeffects.enable = lib.mkDefault true;
+  modules.sound.reaper.enable = lib.mkDefault false;
 }
