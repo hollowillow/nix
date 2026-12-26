@@ -8,6 +8,8 @@
     ./other/theme.nix
     ./sound/easyeffects.nix
     ./sound/reaper.nix
+    ./reading/calibre.nix
+    ./reading/manga.nix
   ];
 
   modules.browser.librewolf.enable = lib.mkDefault true;
@@ -18,4 +20,6 @@
   modules.other.theme.enable = lib.mkDefault true;
   modules.sound.easyeffects.enable = lib.mkDefault true;
   modules.sound.reaper.enable = lib.mkDefault false;
+  modules.reading.calibre.enable = lib.mkDefault false;
+  modules.reading.manga.enable = lib.mkDefault false;
 }
